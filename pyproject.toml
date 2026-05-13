@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=45", "wheel"]
+build-backend = "setuptools.backends._legacy:_Backend"
+
+[project]
+name = "agentmemory-pro"
+version = "1.0.0"
+description = "轻量级 AI Agent 跨会话持久化记忆引擎"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.8"
+authors = [
+    {name = "AgentMemory-Pro Team"},
+]
+keywords = ["ai", "agent", "memory", "persistent", "claude", "cursor", "copilot"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+]
+
+[project.scripts]
+agentmemory = "agentmemory.cli:main"
+
+[tool.setuptools]
+packages = ["agentmemory", "agentmemory.core", "agentmemory.agents", "agentmemory.tui", "agentmemory.utils"]
